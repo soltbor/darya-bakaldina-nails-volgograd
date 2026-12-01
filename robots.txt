@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soltbor.github.io/darya-bakaldina-nails-volgograd/sitemap.xml

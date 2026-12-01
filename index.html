@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Дарья Бакалдина · Мастер маникюра, Волгоград</title>
+  <meta
+    name="description"
+    content="Дарья Бакалдина, мастер ногтевого сервиса в Волгограде (Советский район). Комбинированный маникюр, укрепление, покрытие и декор."
+  />
+  <link rel="canonical" href="https://soltbor.github.io/darya-bakaldina-nails-volgograd/" />
+  <meta property="og:title" content="Дарья Бакалдина · Мастер маникюра, Волгоград" />
+  <meta
+    property="og:description"
+    content="Портфолио работ, услуги и запись на визит. Волгоград, Советский район."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://soltbor.github.io/darya-bakaldina-nails-volgograd/" />
+  <meta property="og:image" content="https://soltbor.github.io/darya-bakaldina-nails-volgograd/assets/work-4.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <script>
+    try {
+      var t = localStorage.getItem("db_theme");
+      if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
+
+  <!-- Google Fonts: Onest + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Onest:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Навигация -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="На главную">
+        <span class="brand-monogram" aria-hidden="true">ДБ</span>
+        <span class="brand-name">Студия эстетики</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav-link">Подход</a>
+        <a href="#works" class="nav-link">Галерея</a>
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#contact" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          id="theme-toggle"
+          aria-label="Сменить тему"
+          aria-pressed="false"
+          title="Сменить тему"
+        >
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-small btn-outline">Записаться</a>
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Мобильная навигация">
+        <a href="#about" class="mobile-nav-link">Подход</a>
+        <a href="#works" class="mobile-nav-link">Галерея</a>
+        <a href="#services" class="mobile-nav-link">Услуги</a>
+        <a href="#contact" class="mobile-nav-link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero секция -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Волгоград, Советский район</span>
+          </div>
+
+          <h1 class="hero-title">
+            Дарья Бакалдина
+            <span class="hero-subtitle">мастер ногтевого сервиса</span>
+          </h1>
+
+          <p class="hero-lead">
+            Бережный уход, выверенная архитектура пластины и эстетичный
+            результат в спокойной обстановке.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Назначить визит</a>
+            <a href="#works" class="btn btn-ghost">Смотреть кейсы</a>
+          </div>
+
+          <dl class="hero-meta" aria-label="Ключевые стандарты">
+            <div class="hero-meta-item">
+              <dt>Стерилизация</dt>
+              <dd>Строго по нормам СанПиН</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>График</dt>
+              <dd>Внимание без спешки</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Носибельность</dt>
+              <dd>Гарантия на покрытие</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual-wrap reveal">
+          <figure class="hero-frame">
+            <img
+              src="assets/work-4.jpg"
+              alt="Молочно-бежевый глянцевый маникюр миндалевидной формы с серебристым декором"
+              class="hero-image"
+            />
+            <figcaption class="hero-badge">
+              <span class="badge-label">@volgograd_art_nail</span>
+              <span class="badge-sub">Реальные кадры</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Подход -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / Философия</span>
+          <h2 class="section-title">Чистота, точность и уважение к здоровью рук</h2>
+        </div>
+
+        <div class="about-grid">
+          <blockquote class="about-quote reveal">
+            «Ухоженные кисти придают внутреннюю уверенность, когда каждая
+            мелочь продумана до миллиметра, а образ смотрится естественно».
+          </blockquote>
+
+          <div class="about-body reveal">
+            <p>
+              Рада знакомству! Создаю аккуратный силуэт от деликатного среза
+              кутикулы до оттенка, который гармонично дополнит ваш стиль.
+            </p>
+            <p>
+              Закладываю достаточно минут на каждого гостя, чтобы укрепить
+              хрупкие края и подобрать подходящую базу в изолированном тихом
+              помещении.
+            </p>
+
+            <div class="pillars-mini">
+              <div class="pillar-chip">
+                <strong>Палитра</strong>
+                <span>Десятки светлых и ярких тонов</span>
+              </div>
+              <div class="pillar-chip">
+                <strong>Ремонт</strong>
+                <span>Восстановление сколов и трещин</span>
+              </div>
+              <div class="pillar-chip">
+                <strong>Уединение</strong>
+                <span>Закрытый кабинет без посторонних</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section class="section works" id="works">
+      <div class="container">
+        <div class="works-top reveal">
+          <div>
+            <span class="section-index">02 / Портфолио</span>
+            <h2 class="section-title">Выполненные работы</h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Фильтр примеров">
+            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">
+              Все
+            </button>
+            <button class="filter-btn" type="button" data-filter="nude" role="tab" aria-selected="false">
+              Нюд
+            </button>
+            <button class="filter-btn" type="button" data-filter="matte" role="tab" aria-selected="false">
+              Мат
+            </button>
+            <button class="filter-btn" type="button" data-filter="art" role="tab" aria-selected="false">
+              Дизайн
+            </button>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <!-- Работа 1 -->
+          <article
+            class="project-card reveal"
+            data-category="nude art"
+            data-project-id="milk-foil"
+            tabindex="0"
+            role="button"
+            aria-label="Открыть карточку: Молочная база с поталью"
+          >
+            <div class="project-thumb">
+              <img
+                src="assets/work-4.jpg"
+                alt="Молочный глянцевый маникюр миндалевидной формы с акцентом потали"
+                loading="lazy"
+              />
+              <span class="project-year">Миндаль</span>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Нежность</span>
+                <span>Фольга</span>
+              </div>
+              <h3 class="project-title">Молочная база с поталью</h3>
+              <p class="project-excerpt">
+                Плавный овал, полупрозрачный кремовый слой и серебристый штрих.
+              </p>
+              <span class="project-more" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Работа 2 -->
+          <article
+            class="project-card reveal"
+            data-category="matte art"
+            data-project-id="lavender-art"
+            tabindex="0"
+            role="button"
+            aria-label="Открыть карточку: Сиреневая графика"
+          >
+            <div class="project-thumb">
+              <img
+                src="assets/work-1.jpg"
+                alt="Лавандовый матовый маникюр с художественной росписью и точками"
+                loading="lazy"
+              />
+              <span class="project-year">Роспись</span>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Вельвет</span>
+                <span>Ботаника</span>
+              </div>
+              <h3 class="project-title">Сиреневая графика</h3>
+              <p class="project-excerpt">
+                Бархатистый лавандовый финиш, тонкие листья и воздушные точки.
+              </p>
+              <span class="project-more" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Работа 3 -->
+          <article
+            class="project-card reveal"
+            data-category="matte nude art"
+            data-project-id="pink-glitter"
+            tabindex="0"
+            role="button"
+            aria-label="Открыть карточку: Пыльная роза и шампань"
+          >
+            <div class="project-thumb">
+              <img
+                src="assets/work-2.jpg"
+                alt="Короткий матовый пыльно-розовый маникюр с золотым глиттером"
+                loading="lazy"
+              />
+              <span class="project-year">Короткие</span>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Пудра</span>
+                <span>Глиттер</span>
+              </div>
+              <h3 class="project-title">Пыльная роза и шампань</h3>
+              <p class="project-excerpt">
+                Практичная длина под мягким топом с переливом золотых блёсток.
+              </p>
+              <span class="project-more" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Работа 4 -->
+          <article
+            class="project-card reveal"
+            data-category="matte"
+            data-project-id="crimson-matte"
+            tabindex="0"
+            role="button"
+            aria-label="Открыть карточку: Алый монохром"
+          >
+            <div class="project-thumb">
+              <img
+                src="assets/work-3.jpg"
+                alt="Красный матовый однотонный маникюр на коротких ногтях"
+                loading="lazy"
+              />
+              <span class="project-year">Однотон</span>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Классика</span>
+                <span>Бархат</span>
+              </div>
+              <h3 class="project-title">Алый монохром</h3>
+              <p class="project-excerpt">
+                Насыщенный красный цвет с проработкой боковых пазух и ровным контуром.
+              </p>
+              <span class="project-more" aria-hidden="true">→</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="section approach" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / Направления</span>
+          <h2 class="section-title">Чем я могу помочь</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Гигиенический маникюр</h3>
+            <p>
+              Комбинированная техника фрезой и ножницами для гладкости кожи
+              и аккуратной линии роста.
+            </p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Укрепление и моделирование</h3>
+            <p>
+              Выравнивание жёстким гелем, исправление клюющих кончиков и
+              безупречный блик.
+            </p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Педикюр и декор</h3>
+            <p>
+              Комплексная обработка стоп и пальцев плюс оформление: стемпинг,
+              слайдеры, френч.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этапы -->
+    <section class="section notes">
+      <div class="container">
+        <div class="notes-box reveal">
+          <div class="notes-header">
+            <span class="section-index">Этапы</span>
+            <h2 class="notes-title">Как проходит встреча</h2>
+          </div>
+
+          <ul class="notes-list">
+            <li>
+              <span class="note-tag">01</span>
+              <div>
+                <strong>Обсуждение идеи</strong>
+                <p>Согласовываем желаемый опил, форму и цветовую гамму до старта.</p>
+              </div>
+            </li>
+            <li>
+              <span class="note-tag">02</span>
+              <div>
+                <strong>Комфортный процесс</strong>
+                <p>Никакого жжения при снятии материала и суеты в ходе сеанса.</p>
+              </div>
+            </li>
+            <li>
+              <span class="note-tag">03</span>
+              <div>
+                <strong>Прозрачный расчёт</strong>
+                <p>Честная стоимость без доплат, итог известен заранее.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Связь и запись (строгий блок) -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card contact-card-strict reveal">
+          <div class="contact-info">
+            <span class="section-index section-index-light">04 / Связь</span>
+            <h2 class="contact-title">Запись на приём</h2>
+            <p class="contact-lead">
+              Представьтесь в анкете и напишите удобный час, чтобы перейти в
+              нужный мессенджер с готовым текстом.
+            </p>
+
+            <div class="contact-table">
+              <div class="contact-row">
+                <span class="channel-label">Номер</span>
+                <div class="channel-actions">
+                  <a href="tel:+79616850417" class="channel-value">
+                    +7 (961) 685-04-17
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn copy-btn-strict"
+                    data-copy="+7 (961) 685-04-17"
+                    aria-label="Скопировать телефон"
+                  >
+                    Копировать
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="channel-label">Профиль</span>
+                <div class="channel-actions">
+                  <a
+                    href="https://www.instagram.com/volgograd_art_nail/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value"
+                  >
+                    @volgograd_art_nail
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn copy-btn-strict"
+                    data-copy="@volgograd_art_nail"
+                    aria-label="Скопировать ник"
+                  >
+                    Копировать
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form contact-form-strict" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="sender-name">Имя <span class="req-mark" aria-hidden="true">*</span></label>
+              <input
+                id="sender-name"
+                name="name"
+                type="text"
+                placeholder="Алина"
+                autocomplete="given-name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-date">Пожелания по дате <span class="req-mark" aria-hidden="true">*</span></label>
+              <input
+                id="sender-date"
+                name="date"
+                type="text"
+                placeholder="24.03 в 18:00"
+                required
+              />
+            </div>
+
+            <div class="message-preview" aria-live="polite">
+              <span class="preview-label">Черновик сообщения</span>
+              <p class="preview-text" id="message-preview">
+                Здравствуйте! Я Алина, хотелось бы записаться на 24.03 в 18:00.
+              </p>
+            </div>
+
+            <div class="messenger-actions">
+              <button
+                type="button"
+                class="btn-strict btn-strict-primary"
+                data-messenger="telegram"
+              >
+                Telegram
+              </button>
+              <button
+                type="button"
+                class="btn-strict"
+                data-messenger="whatsapp"
+              >
+                WhatsApp
+              </button>
+              <button
+                type="button"
+                class="btn-strict"
+                data-messenger="instagram"
+              >
+                Instagram
+              </button>
+              <button
+                type="button"
+                class="btn-strict btn-strict-muted"
+                id="copy-message-btn"
+              >
+                Скопировать текст
+              </button>
+            </div>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> · Частная практика</p>
+      <div class="footer-links">
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-dialog">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Закрыть окно">
+        ✕
+      </button>
+      <div class="modal-media" id="modal-media">
+        <img id="modal-image" src="" alt="" />
+        <button class="modal-nav modal-prev" type="button" id="modal-prev" aria-label="Предыдущая работа">
+          ←
+        </button>
+        <button class="modal-nav modal-next" type="button" id="modal-next" aria-label="Следующая работа">
+          →
+        </button>
+        <span class="modal-counter" id="modal-counter" aria-live="polite">01 / 04</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span id="modal-year"></span>
+          <span id="modal-role"></span>
+        </div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-highlights" id="modal-highlights"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast уведомление -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

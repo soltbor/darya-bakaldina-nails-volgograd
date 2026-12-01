@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 · Страница не найдена</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <script>
+    try {
+      var t = localStorage.getItem("db_theme");
+      if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Onest:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-main: #ffffff;
+      --bg-soft: #f5f5f5;
+      --text-main: #111111;
+      --text-muted: #5f5f5f;
+      --border: rgba(17, 17, 17, 0.14);
+      --btn-bg: #111111;
+      --btn-text: #ffffff;
+    }
+
+    [data-theme="dark"] {
+      --bg-main: #0d0d0d;
+      --bg-soft: #171717;
+      --text-main: #f5f5f5;
+      --text-muted: #a3a3a3;
+      --border: rgba(255, 255, 255, 0.14);
+      --btn-bg: #f5f5f5;
+      --btn-text: #111111;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .error-box {
+      width: min(520px, 100%);
+      padding: 40px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .mark {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 24px;
+      border-radius: 4px;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: "Onest", sans-serif;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+    }
+
+    .code {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-family: "Onest", sans-serif;
+      font-size: clamp(1.7rem, 4vw, 2.2rem);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    p {
+      margin: 0 0 28px;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .home-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 12px 22px;
+      border-radius: 4px;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .home-btn:hover {
+      opacity: 0.88;
+    }
+
+    @media (max-width: 520px) {
+      .error-box {
+        padding: 28px 22px;
+      }
+      .home-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="error-box">
+    <span class="mark" aria-hidden="true">ДБ</span>
+    <span class="code">Ошибка 404</span>
+    <h1>Страница не найдена</h1>
+    <p>
+      Возможно, в адресе допущена опечатка или раздел переехал. Перейдите на
+      главную страницу, чтобы посмотреть работы и контакты для записи.
+    </p>
+    <a href="./" class="home-btn" id="home-link">Вернуться на главную</a>
+  </main>
+  <script>
+    (function () {
+      var link = document.getElementById("home-link");
+      if (!link) return;
+      var repo = "/darya-bakaldina-nails-volgograd/";
+      if (window.location.pathname.indexOf(repo) === 0) {
+        link.setAttribute("href", repo);
+      } else if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") {
+        link.setAttribute("href", "/");
+      }
+    })();
+  </script>
+</body>
+</html>
